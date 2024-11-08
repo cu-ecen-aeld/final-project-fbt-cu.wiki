@@ -1,7 +1,5 @@
 # Overview
 
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
-
 The objective of this project is to develop a dual-port CAN device that can be accessed via network using sockets.
 
 A Raspberry Pi 4B will be used to host the server, and will communicate through SPI to the dual-port CAN hat. Clients will then request a connection to the server through sockets and each client will be able to read and write data to each of the CAN ports. The server will be able to handle several connections and share both ports to each and every client.
@@ -28,13 +26,11 @@ The project will use Buildroot as the target build system.
 
 # Previously Discussed Content
 
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
 * aesdsocket
     * Will be used as a base for the socket and threading portion of the project.
 
 # New Content
 
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
 * Use of SPI communication
 * Creating a socket client
 
