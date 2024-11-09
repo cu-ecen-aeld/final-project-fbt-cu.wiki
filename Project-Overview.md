@@ -36,17 +36,16 @@ The project will use Buildroot as the target build system.
 
 # Shared Material
 
-* TBD
+* None for the moment
 
 # Source Code Organization
 
-Buildroot Repository will be hosted at [TBD]
+Buildroot configuration will be hosted in a repository at https://github.com/fbt-cu/final-project-buildroot
 
-CANSocket application code will be hosted in a repository at [TBD]
+CANSocket application code will be hosted in a repository at https://github.com/fbt-cu/final-project-can-socket
 
-CANClient application code will be hosted in a repository at [TBD]
+CANClient application code will be hosted in a repository at https://github.com/fbt-cu/final-project-can-client
 
-We request 2 additional repositories for application CANSocket and CANClient.
 
 # Schedule Page
 
