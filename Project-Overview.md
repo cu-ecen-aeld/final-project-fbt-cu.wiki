@@ -50,4 +50,4 @@ We request 2 additional repositories for application CANSocket and CANClient.
 
 # Schedule Page
 
-TBD: Include link to shared schedule wiki page below.
+[Schedule Page](https://github.com/users/fbt-cu/projects/1/views/1?groupedBy%5BcolumnId%5D=146550199)
