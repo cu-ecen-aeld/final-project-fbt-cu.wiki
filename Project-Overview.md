@@ -22,7 +22,7 @@ The project will use Buildroot as the target build system.
 
 # Open Source Projects Used
 
-* [WiringPi](https://github.com/WiringPi/WiringPi)
+* None for the moment
 
 # Previously Discussed Content
 
