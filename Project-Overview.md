@@ -32,7 +32,7 @@ The project will use Buildroot as the target build system.
 # New Content
 
 * Use of SPI communication
-* Creating a socket client
+* Creating a socket client with a GUI in python
 
 # Shared Material
 
