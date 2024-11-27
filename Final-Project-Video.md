@@ -1,6 +1,10 @@
 # Overview
 
-This page provides an overview of Fernando's contribution to the AESD Final Project.
+This page provides an overview of the AESD Final Project.
+
+# Video Link
+
+https://drive.google.com/file/d/1NE8N9gtYTboWz7VHYvMIgVlJb6OSpv0J/view?usp=sharing
 
 # Video Outline
 
