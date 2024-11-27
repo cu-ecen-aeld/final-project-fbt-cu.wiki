@@ -4,7 +4,7 @@ This page provides an overview of the AESD Final Project.
 
 # Video Link
 
-https://drive.google.com/file/d/1NE8N9gtYTboWz7VHYvMIgVlJb6OSpv0J/view?usp=sharing
+https://drive.google.com/file/d/15hZz3cGJPRA-dlZ3R58NAy_UVO8BcyNr/view?usp=drive_link
 
 # Video Outline
 
