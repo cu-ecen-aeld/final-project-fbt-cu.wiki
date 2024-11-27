@@ -50,3 +50,7 @@ CANClient application code will be hosted in a repository at https://github.com/
 # Schedule Page
 
 [Schedule Page](https://github.com/users/fbt-cu/projects/1/views/1?groupedBy%5BcolumnId%5D=146550199)
+
+# Student Video Demos
+
+[Video Demo](https://github.com/cu-ecen-aeld/final-project-fbt-cu/wiki/Final-Project-Video)
